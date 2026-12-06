@@ -1,4 +1,4 @@
-# Results for Sat Dec  5 22:14:43 UTC 2026
+# Results for Sun Dec  6 22:19:27 UTC 2026
 # ELS
 ```
 Daily data from: DEC-02
@@ -14,7 +14,7 @@ Alkalinity (CaCO3): 120
 ```
 # Rossdale
 ```
-Daily data from: DEC-04
+Daily data from: DEC-05
 Monthly data from: 2026-10
 pH: 7.9
 Calcium (Ca): 45.0
