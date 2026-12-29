@@ -1,27 +1,27 @@
-# Results for Tue Dec 29 00:08:27 UTC 2026
+# Results for Tue Dec 29 21:47:16 UTC 2026
 # ELS
 ```
-Daily data from: DEC-27
+Daily data from: DEC-28
 Monthly data from: 2026-11
-pH: 7.8
+pH: 7.9
 Calcium (Ca): 45.4
 Magnesium (Mg): 14.875
 Sodium (Na): 7.1
-Bicarbonate (HCO3): 161.04
+Bicarbonate (HCO3): 164.7
 Sulphate (SO4): 60.4
 Chloride (Cl): 4.4
-Alkalinity (CaCO3): 132
+Alkalinity (CaCO3): 135
 ```
 # Rossdale
 ```
-Daily data from: DEC-27
+Daily data from: DEC-28
 Monthly data from: 2026-11
 pH: 8.0
 Calcium (Ca): 45.4
 Magnesium (Mg): 14.875
 Sodium (Na): 7.1
-Bicarbonate (HCO3): 157.38
+Bicarbonate (HCO3): 159.82
 Sulphate (SO4): 60.4
 Chloride (Cl): 4.4
-Alkalinity (CaCO3): 129
+Alkalinity (CaCO3): 131
 ```
